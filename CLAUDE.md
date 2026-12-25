@@ -113,7 +113,7 @@ GitHub Pages（burneycherry.github.io）で公開し、主に iPad / iPhone の 
 1. 変更前に該当関数を抽出して読む。
 2. 文字列置換で編集。
 3. `node tests/check-syntax.mjs` で構文チェック。
-4. `node tests/timing.mjs` でタイマー回帰テスト（設定秒数 ±0.1 秒以内）、`node tests/logic.mjs` / `node tests/nside.mjs` で通電判定テスト、`node tests/touch.mjs` でタッチ操作テスト、`node tests/print.mjs` で印刷・PDF テスト。
+4. 変えた所に応じてテスト（ユーザー指定 2026-12-25、詳細は docs/testing.md）。シミュレーション関係を変えたら `node tests/timing.mjs`（設定秒数 ±0.1 秒以内）・`node tests/logic.mjs`・`node tests/nside.mjs`、タッチ操作を変えたら `node tests/touch.mjs`、印刷・PDF を変えたら `node tests/print.mjs`。
 5. 見た目を変えたら `node tests/render.mjs <出力.png>` でスクリーンショットを撮って確認。
 6. 日本語でコミット。
 
